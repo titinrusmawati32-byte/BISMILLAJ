@@ -1,0 +1,6 @@
+{
+  "name": "EduTest CBT",
+  "description": "Sistem Ujian Berbasis Komputer (CBT) dengan Portal Siswa, Lembar Jawaban Interaktif, Navigasi Soal, Status Ragu-Ragu, dan Panel Skor Analitik Real-Time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
